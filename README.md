@@ -120,21 +120,4 @@ The agents interact with the traffic environment through observations, actions, 
 
 The project is an experimental implementation. Agent performance and training behavior are still being refined, and improvements over fixed-timing traffic control have not yet been established through systematic evaluation.
 
-## 👥 Project Team
 
-**Carleton University — Fall 2025**
-
-**Course:** COMP 4010 — Introduction to Reinforcement Learning
-
-**Instructor:** Junfeng Wen
-
-**Team Members:**
-- Nikhil Bansal
-- Sham Ruthirapragas
-- Rohan Doulakar
-- Laven Joshi
-- Bibek Singh Kahlon
-
-## 📄 License
-
-See the [LICENSE](LICENSE) file for license information.
